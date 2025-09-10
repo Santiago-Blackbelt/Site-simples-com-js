@@ -113,10 +113,13 @@ header nav ul li:hover::after {
     justify-content: center;
     align-items: center;
     opacity: 0;
+    transform: translateY(100vw);
+    transition: transform 0.9s ease-in-out, opacity 0.9s ease-in-out;
 }
 
 .active {
     opacity: 1;
+    transform: translateX(0);
 }
 
 .product-img {
@@ -127,6 +130,9 @@ header nav ul li:hover::after {
     justify-content: center;
     position: relative;
     z-index: 2;
+    transform: translateX(200px);
+    transition-delay: 0.5s ;
+    transition: transform 0.6s ease, opacity 0.6s ease;
 }
 
 .product-img img {
@@ -183,38 +189,46 @@ header nav ul li:hover::after {
 }
 
 .arrows {
-    position: absolute;
-    width: 90%;
+    width: 100%;
     display: flex;
     justify-content: space-between;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 5;
+    pointer-events: none;
 }
 
 .arrows-btn {
-  width: 50px;
-  height: 50px;
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   cursor: pointer;
-  background-color: transparent; 
+  background: transparent; 
   border: none;
   display: flex;                
   align-items: center;
   justify-content: center;
+  pointer-events: auto;
 }
 
+#prev, #next {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+#prev { left:20px; }
+#next { right:20px; }
+
+
+
 .arrows-btn svg {
-  width: 32px;  
-  height: 32px;
-  fill: #00f7ff; 
+  width: 40px;  
+  height: 40px;
+  fill: #00f7ff;
+  transition: transform 0.2s ease; 
 }
 
 .arrows-btn:hover {
 
-    background-color: rgba(0, 247, 255, 0.2);
-    border-color: #00f7ff;
+    transform: scale(1.2)
 }
 
 .indicators {
