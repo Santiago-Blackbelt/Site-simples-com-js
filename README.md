@@ -1,6 +1,6 @@
 # Site Simples 
 
-Projeto Responsivo
+
 Site para treino de **HTML, CSS e JavaScript**.  
 
 ## 🖼️ [Preview do site]
