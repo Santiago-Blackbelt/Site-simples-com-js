@@ -357,10 +357,20 @@ header nav ul li a:hover {
 
 .product-img img {
     max-width: 100%;
-    max-height: auto;  /* deixa a imagem se adaptar */
+    height: auto;  /* deixa a imagem se adaptar */
 }
 
 .content {
     align-items: center;   /* centraliza texto */
     text-align: center; /* centraliza conteúdo */
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 12px;
+  }
+
+  .item {
+    padding: 10px;
+  }
 }
