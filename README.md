@@ -1,7 +1,7 @@
 Site para treino de HTML, CSS, JS.
 
 
-![Preview do site] [./equipe.PNG]
+![Preview do site] [equipe.PNG]
 
 Tecnologias
 HTML
